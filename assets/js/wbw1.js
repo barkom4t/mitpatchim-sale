@@ -38,8 +38,35 @@
   var flip = document.querySelector("[data-flip]");
   var sideBtns = document.querySelectorAll("[data-side]");
   var spotsList = document.querySelector("[data-spots-list]"), backNote = document.querySelector("[data-backnote]");
+  /* ---- Handwriting: the journal lines on the back of a card write themselves ---- */
+  var writeInk = function (box) {
+    if (!box) return;
+    var lines = [].slice.call(box.querySelectorAll("[data-line]"));
+    clearTimeout(box._t);
+    lines.forEach(function (l) { l.textContent = ""; l.classList.remove("is-typing"); });
+    if (reduce) { lines.forEach(function (l) { l.textContent = l.dataset.line; }); return; }
+    var li = 0, ci = 0;
+    var step = function () {
+      var l = lines[li]; if (!l) return;
+      l.classList.add("is-typing");
+      var t = l.dataset.line;
+      ci++; l.textContent = t.slice(0, ci);
+      if (ci >= t.length) { l.classList.remove("is-typing"); li++; ci = 0; box._t = setTimeout(step, 380); }
+      else box._t = setTimeout(step, 55 + Math.random() * 70);
+    };
+    box._t = setTimeout(step, 700);
+  };
+  var autoInk = document.querySelectorAll("[data-ink-auto]");
+  if (autoInk.length && "IntersectionObserver" in window) {
+    var inkIo = new IntersectionObserver(function (en) {
+      en.forEach(function (e) { if (e.isIntersecting) { inkIo.unobserve(e.target); writeInk(e.target); } });
+    }, { threshold: 0.6 });
+    autoInk.forEach(function (b) { inkIo.observe(b); });
+  } else autoInk.forEach(writeInk);
+
   var setSide = function (side, user) {
     if (!flip) return;
+    if (side === "back") writeInk(flip.querySelector("[data-ink]"));
     flip.classList.toggle("is-back", side === "back");
     sideBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.side === side)); });
     if (spotsList) spotsList.hidden = side === "back";
