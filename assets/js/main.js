@@ -717,7 +717,8 @@
       const file = href.split("#")[0].split("?")[0];
       if (Object.prototype.hasOwnProperty.call(CFG.linkMap, file)) {
         const to = CFG.linkMap[file];
-        a.setAttribute("href", to);
+        const hash = href.includes("#") ? href.slice(href.indexOf("#")) : "";
+        a.setAttribute("href", to + hash);
         if (/^https?:/.test(to)) { a.target = "_blank"; a.rel = "noopener"; }
       }
     });

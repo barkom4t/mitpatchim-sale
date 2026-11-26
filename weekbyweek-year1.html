@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://connect.facebook.net; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://www.facebook.com https://connect.facebook.net https://mitpatchim-analytics.hlomit.workers.dev; frame-src https://www.youtube-nocookie.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WeekByWeek לשנה הראשונה · קלף וסרטון לכל שבוע | מתפתחים ביחד</title>
+<meta name="description" content="52 קלפים, קלף לכל שבוע בשנה הראשונה: מה קורה עכשיו אצל התינוק, פעילות מתאימה וסרטון קצר של שלומית שוסטר לסריקה. בגב כל קלף יומן תיעוד לשנה הראשונה.">
+<meta property="og:title" content="WeekByWeek לשנה הראשונה · עולם התפתחותי שלם בחפיסה אחת">
+<meta property="og:description" content="52 קלפים ו־52 סרטונים של שלומית שוסטר, קלף לכל שבוע מלידה ועד גיל שנה, עם יומן תיעוד בגב כל קלף.">
+<meta property="og:image" content="assets/img/wbw-year1-shlomit.jpg">
+<meta name="theme-color" content="#FCE3EA">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400..700&family=Playpen+Sans+Hebrew:wght@400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="assets/img/wbw-year1-shlomit.jpg" fetchpriority="high">
+<link rel="stylesheet" href="assets/css/style.css?v=f8a23c7f64">
+<link rel="stylesheet" href="assets/css/wbw1.css?v=3b06cedcc1">
+</head>
+<body data-page="wbw1" data-cta-href="#order" data-cta-label="להזמנת הערכה">
+<div data-header></div>
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section class="w1-hero" data-track-section="hero">
+    <div class="container w1-hero-in">
+      <div class="w1-hero-txt">
+        <p class="w1-kicker">WeekByWeek · מלידה ועד גיל שנה</p>
+        <h1>עולם התפתחותי שלם בחפיסה אחת</h1>
+        <p class="w1-lead">52 קלפים, קלף לכל שבוע בשנה הראשונה. על כל קלף כתוב מה קורה עכשיו אצל התינוק ואיזו פעילות אפשר לעשות איתו, ובסריקה עם הטלפון מגיע סרטון קצר של שלומית שמראה איך. בגב כל קלף יש יומן תיעוד, כך שבסוף השנה נשארת לכם מזכרת.</p>
+        <div class="w1-offer">
+          <div class="w1-price" data-price="wbw-year1"><b>₪345</b></div>
+          <p class="w1-sale sale-only">מחיר מבצע נובמבר, נגמר בעוד <span data-countdown-mini></span></p>
+        </div>
+        <div class="w1-ctas">
+          <a class="btn btn--primary btn--lg" href="#" data-buy="wbw-year1">להזמנת הערכה <i data-icon="arrow" class="arrow"></i></a>
+          <a class="w1-link" href="#week">באיזה שבוע הבייבי שלכם?</a>
+        </div>
+        <ul class="w1-trust">
+          <li><span class="st" aria-hidden="true">★★★★★</span><b>4.8</b> בגוגל</li>
+          <li>מעל 30 שנות ניסיון</li>
+          <li>משלוח עד הבית</li>
+        </ul>
+      </div>
+      <figure class="w1-hero-ph">
+        <img src="assets/img/wbw-year1-shlomit.jpg" alt="שלומית שוסטר מחזיקה תינוק ליד ערכת WeekByWeek לשנה הראשונה" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ===== WEEK FINDER (the interactive deck) ===== -->
+  <section class="section w1-finder" id="week" data-track-section="week_tool">
+    <div class="container">
+      <div class="w1-head">
+        <h2>באיזה שבוע הבייבי שלכם?</h2>
+        <p>הקלפים ממוספרים לפי שבועות. הזינו תאריך לידה, או תאריך לידה משוער אם הבייבי עוד בבטן, ותראו איזה קלף מחכה לכם השבוע.</p>
+      </div>
+
+      <div class="w1-tool" data-weektool>
+        <div class="w1-controls">
+          <div class="w1-mode" role="group" aria-label="מה התאריך">
+            <button type="button" data-mode="born" aria-pressed="true">הבייבי כבר נולד</button>
+            <button type="button" data-mode="due" aria-pressed="false">עוד בבטן / קונים במתנה</button>
+          </div>
+          <label class="w1-date"><span data-date-label>תאריך הלידה</span><input type="date" data-date></label>
+          <label class="w1-range"><span>או גררו לשבוע: <b data-range-out>1</b></span><input type="range" min="1" max="52" value="1" data-range aria-label="מספר השבוע"></label>
+        </div>
+
+        <div class="w1-stage">
+        <div class="w1-deckwrap">
+          <div class="w1-deck" data-deck aria-hidden="true"></div>
+          <div class="w1-quarters" aria-hidden="true"><span>חודשים 0–3</span><span>3–6</span><span>6–9</span><span>9–12</span></div>
+        </div>
+
+        <div class="w1-result" data-result aria-live="polite">
+          <div class="w1-res-week">
+            <span class="w1-res-k">הקלף של השבוע</span>
+            <b data-res-num>?</b>
+          </div>
+          <div class="w1-res-body">
+            <h3 data-res-title>בחרו תאריך או גררו את הסרגל</h3>
+            <p data-res-text>ונראה לכם איפה אתם בחפיסה, וכמה קלפים, סרטונים ועמודי יומן עוד לפניכם.</p>
+            <div data-res-band hidden>
+              <p class="w1-band-h" data-band-title></p>
+              <ul class="w1-band" data-band-list></ul>
+              <p class="w1-note">טווחים כלליים בלבד. כל תינוק מתפתח בקצב שלו.</p>
+            </div>
+            <div class="w1-res-cta" data-res-cta hidden>
+              <a class="btn btn--primary" href="#" data-buy="wbw-year1">להזמנת הערכה <i data-icon="arrow" class="arrow"></i></a>
+              <span class="w1-res-price" data-price="wbw-year1" data-compact></span>
+            </div>
+            <div class="w1-res-cta" data-res-y2 hidden>
+              <a class="btn btn--primary" href="#" data-buy="wbw-year2">לערכת השנה השנייה <i data-icon="arrow" class="arrow"></i></a>
+              <span class="w1-res-price" data-price="wbw-year2" data-compact></span>
+            </div>
+          </div>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ONE CARD, UP CLOSE ===== -->
+  <section class="section section--cream w1-card" id="card" data-track-section="card">
+    <div class="container w1-card-in">
+      <div class="w1-card-txt">
+        <h2>ככה נראה קלף אחד</h2>
+        <p class="w1-sub">זה הקלף של שבוע 4, אמיתי מתוך החפיסה. געו בנקודות כדי לראות מה יש עליו.</p>
+        <ol class="w1-spots-list" data-spots-list>
+          <li data-spot="1" aria-current="true"><b>מספר השבוע.</b> שולפים כל שבוע את הקלף הבא, ותמיד יודעים איפה אתם.</li>
+          <li data-spot="2"><b>נושא השבוע.</b> מה חשוב לדעת ולעשות עכשיו, בשבוע הזה של התינוק. כאן: "נמר על העץ".</li>
+          <li data-spot="3"><b>הסבר קצר ופעילות.</b> בשבוע 4 זו תנוחה שמקלה על גזים וכאבי בטן.</li>
+          <li data-spot="4"><b>קוד לסרטון.</b> סורקים עם המצלמה של כל טלפון, ושלומית מראה איך עושים את זה.</li>
+        </ol>
+        <p class="w1-sub">ובגב הקלף, יומן תיעוד לשבוע שעבר עליכם.</p>
+      </div>
+      <div class="w1-card-vis">
+        <div class="w1-cardimg">
+          <img src="assets/img/cards-how/card-week4.jpg" alt="קלף שבוע 4 מתוך הערכה: להיות כמו נמר על העץ, תנוחה שמקלה על גזים וכאבי בטן, עם קוד לסרטון" width="560" height="866" loading="lazy">
+          <button type="button" class="w1-spot" data-spot="1" style="top:19%;left:65%" aria-label="מספר השבוע">1</button>
+          <button type="button" class="w1-spot" data-spot="2" style="top:7%;left:12%" aria-label="נושא השבוע">2</button>
+          <button type="button" class="w1-spot" data-spot="3" style="top:31%;left:22%" aria-label="הסבר ופעילות">3</button>
+          <button type="button" class="w1-spot" data-spot="4" style="top:85%;left:73%" aria-label="קוד לסרטון">4</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== VIDEO ===== -->
+  <section class="section w1-video" data-track-section="video">
+    <div class="container w1-video-in">
+      <div class="w1-video-box">
+        <video controls playsinline preload="none" poster="assets/video/cards-how-poster.jpg" src="assets/video/cards-how.mp4" data-track-video="CardsVideoPlay" aria-label="שלומית מראה איך הקלפים עובדים"></video>
+      </div>
+      <div class="w1-video-txt">
+        <h2>מי אמר שתינוקות לא מגיעים עם חוברת הפעלה?</h2>
+        <p class="w1-sub">בסרטון שלומית מראה איך הקלפים עובדים, בפחות מדקה. כל שבוע זה שלושה צעדים:</p>
+        <ol class="w1-steps">
+          <li><b>שולפים את קלף השבוע</b>ומגלים מה הבייבי חווה עכשיו ולמה.</li>
+          <li><b>סורקים וצופים</b>בסרטון הדרכה קצר, מכל טלפון חכם, אייפון או אנדרואיד.</li>
+          <li><b>משחקים ומתעדים</b>מתרגלים את הפעילות יחד, וכותבים ומצלמים את הרגעים ביומן שבגב הקלף.</li>
+        </ol>
+        <a class="btn btn--primary" href="#order">השתכנעתם? ככה מזמינים <i data-icon="arrow" class="arrow"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY (emotional benefits) ===== -->
+  <section class="section section--tight w1-why" data-track-section="why">
+    <div class="container">
+      <div class="w1-head center">
+        <h2>מה הקלפים נותנים לכם</h2>
+      </div>
+      <div class="w1-why-grid">
+        <div class="w1-why-i"><i data-icon="leaf"></i><h3>התפתחות ברוגע</h3><p>כל קלף נותן כלים פשוטים לעודד את ההתפתחות של הבייבי, בלי לחץ ובלי ניחושים.</p></div>
+        <div class="w1-why-i"><i data-icon="heart"></i><h3>חיבור אמיתי</h3><p>הפעילויות המשותפות וההבנה של מה שהתינוק צריך מעמיקות את הקשר ביניכם.</p></div>
+        <div class="w1-why-i"><i data-icon="shield"></i><h3>ביטחון ושקט</h3><p>במקום לחפש תשובות בגוגל, מקבלים ידע מקצועי משלומית בדיוק בשבוע שבו הוא רלוונטי.</p></div>
+        <div class="w1-why-i"><i data-icon="book"></i><h3>יומן לכל החיים</h3><p>הערכה הופכת ליומן מרגש של השנה הראשונה, מתנה לכם ולבייבי.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== JOURNAL ===== -->
+  <section class="section section--tight w1-journal" data-track-section="journal">
+    <div class="container w1-journal-in">
+      <figure class="w1-journal-ph"><img src="assets/img/mom-cards.jpg" alt="אמא כותבת ביומן שבגב הקלף ליד התינוק" loading="lazy"></figure>
+      <div>
+        <h2>יומן לשנה שלא חוזרת</h2>
+        <p>בגב כל קלף יש מקום לכתוב ולתעד את מה שקרה השבוע: חוויה, רגע מצחיק, צעד ראשון. אפשר גם לצלם את התינוק עם הקלף לפי שבועות וחודשים.</p>
+        <p class="w1-hand">בסוף השנה נשארת לכם מזכרת מרגשת מהרגעים המשמעותיים של הבייבי ושלכם כמשפחה.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHAT'S INSIDE ===== -->
+  <section class="section section--cream w1-inside" data-track-section="inside">
+    <div class="container">
+      <div class="w1-head center">
+        <h2>מה מקבלים בקופסה</h2>
+      </div>
+      <div class="w1-inside-grid">
+        <figure class="w1-box-ph"><img src="assets/img/card-year1.jpg" alt="קופסת ערכת WeekByWeek לשנה הראשונה" loading="lazy"></figure>
+        <ul class="w1-list">
+          <li><i data-icon="cards"></i><div><b>52 קלפים, קלף לכל שבוע</b>מלידה ועד יום ההולדת הראשון</div></li>
+          <li><i data-icon="video"></i><div><b>52 סרטוני הדרכה של שלומית</b>סורקים את הקוד וצופים, מתי שנוח ומכל טלפון</div></li>
+          <li><i data-icon="sparkles"></i><div><b>היכרות עם אבני הדרך</b>מתי יגיע קשר העין? מתי הצחוק הראשון? מתי יתהפך?</div></li>
+          <li><i data-icon="hand"></i><div><b>פעילויות של מגע, תנועה ואהבה</b>רעיונות שמתאימים לכל שלב התפתחותי</div></li>
+          <li><i data-icon="heart"></i><div><b>טיפים להקלה על גזים וכאבי בטן</b>כמו "נמר על העץ" שבקלף של שבוע 4</div></li>
+          <li><i data-icon="book"></i><div><b>יומן תיעוד בגב הקלפים</b>מזכרת מרגשת מהשנה הראשונה</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GIFT ===== -->
+  <section class="section w1-gift" id="gift" data-track-section="gift">
+    <div class="container w1-gift-in">
+      <div>
+        <h2>מתנת לידה שמלווה שנה שלמה</h2>
+        <p>מתנה שנפתחת מחדש כל שבוע, 52 פעמים, ומלווה את ההורים ואת הבייבי עד יום ההולדת הראשון. היא מגיעה בקופסה מעוצבת שנעים לתת.</p>
+        <ul class="w1-ticks">
+          <li>משלוח עד הבית, או איסוף עצמי מרמת גן או גבעתיים</li>
+          <li class="buyme-only">מכבדים BUYME. <a href="https://wa.me/972512279090?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%9E%D7%9E%D7%A9%20BUYME%20%D7%A2%D7%9C%20%D7%A2%D7%A8%D7%9B%D7%AA%20WeekByWeek%20%D7%9C%D7%A9%D7%A0%D7%94%20%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94" target="_blank" rel="noopener">כתבו לנו בוואטסאפ</a> ונסביר איך לממש</li>
+          <li>אפשר להחליף או להחזיר עד 14 יום, <a href="terms.html#s5">לפי התקנון</a></li>
+        </ul>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="#" data-buy="wbw-year1"><i data-icon="gift"></i> להזמנה כמתנה</a>
+        </div>
+      </div>
+      <figure class="w1-gift-ph"><img src="assets/img/sh-kit-rug.jpg" alt="שלומית יושבת על שטיח ומחזיקה קלף מתוך הערכה" loading="lazy"></figure>
+    </div>
+  </section>
+
+  <!-- ===== MESSAGES (real messages from parents, as published on Shlomit's own pages) ===== -->
+  <section class="section section--cream w1-msgs" data-track-section="messages">
+    <div class="container">
+      <div class="w1-head center">
+        <h2>הצצה להודעות שאנחנו מקבלים</h2>
+        <p>אין דבר שמרגש אותנו יותר מההודעות והתמונות שלכם עם הערכה. געו בהודעה כדי להגדיל.</p>
+      </div>
+    </div>
+    <div class="w1-msg-row" data-msgs>
+      <button type="button" class="w1-msg"><img src="assets/img/wbw1-msgs/msg1.jpg" alt="הודעה מאבא שרכש את הערכה: זה כמו מפת דרך נחמדה לשלבי ההתפתחות" loading="lazy"></button>
+      <button type="button" class="w1-msg"><img src="assets/img/wbw1-msgs/msg2.jpg" alt="הודעה מאמא שקיבלה את הערכה: העיצוב, ההקפדה על הפרטים והמשלוח המהיר" loading="lazy"></button>
+      <button type="button" class="w1-msg"><img src="assets/img/wbw1-msgs/msg3.jpg" alt="הודעה: חמתי הביאה לי ללידה את ערכת הקלפים, שמלווה אותנו כבר 5 חודשים" loading="lazy"></button>
+      <button type="button" class="w1-msg"><img src="assets/img/wbw1-msgs/msg4.jpg" alt="הודעה עם תמונות של תינוקת עם קלף החודש" loading="lazy"></button>
+      <button type="button" class="w1-msg"><img src="assets/img/wbw1-msgs/msg5.jpg" alt="הודעה עם תמונה של תינוק ליד הקלפים" loading="lazy"></button>
+      <button type="button" class="w1-msg"><img src="assets/img/wbw1-msgs/msg6.jpg" alt="הודעה ארוכה מאמא על הקלפים" loading="lazy"></button>
+      <button type="button" class="w1-msg"><img src="assets/img/wbw1-msgs/msg7.jpg" alt="הודעות מהורים על הערכה" loading="lazy"></button>
+      <button type="button" class="w1-msg"><img src="assets/img/wbw1-msgs/msg8.jpg" alt="הודעה עם תמונה של תינוק עם קלף" loading="lazy"></button>
+    </div>
+    <dialog class="w1-lb" data-lb aria-label="הודעה בגודל מלא"><button type="button" class="w1-lb-x" aria-label="סגירה">×</button><img alt=""></dialog>
+  </section>
+
+  <!-- ===== REVIEWS (real Google reviews, verbatim; names shortened) ===== -->
+  <section class="section section--brand nv-voices" data-track-section="reviews" style="overflow:hidden">
+    <div class="container">
+      <div class="section-head center">
+        <h2>מה אומרים על שלומית בגוגל</h2>
+        <a class="g-badge" href="https://maps.google.com/?cid=18266684953389879065" target="_blank" rel="noopener"><svg class="g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h6a5.1 5.1 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.2-4.7 3.2-7.9Z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.7l-3.6-2.8c-1 .7-2.3 1.1-3.8 1.1-2.9 0-5.4-2-6.3-4.6H2v2.9A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.7 14a6.6 6.6 0 0 1 0-4.2V7H2a11 11 0 0 0 0 9.9L5.7 14Z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.3 1.7l3.2-3.2A11 11 0 0 0 2 7l3.7 2.9C6.6 7.3 9.1 5.4 12 5.4Z"/></svg><b>4.8</b><span class="st">★★★★★</span><span>הדירוג שלנו בגוגל</span></a>
+      </div>
+      <div class="nv-wall">
+<div class="nv-col">
+<blockquote class="msg"><p>זכיתי להכיר את שלומית ועדי (השוסטריות 🩵) בסדנת דנסטן שלהן ומה שנקרא- מאז היסטוריה… אני נעזרת בסירטוני הדרכה שלהן (כחלק מ״מתפתחים ביחד״) <mark>ובזכותן יש לי הרבה יותר ביטחון כאמא טרייה.</mark> תודה עלייכן בקיצור🙏🏼</p><footer><img class="av" src="assets/img/reviews/vizel.png" alt="" width="36" height="36" loading="lazy"><b>עמית ו.</b><span class="st" aria-label="5 כוכבים">★★★★★</span><svg class="g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h6a5.1 5.1 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.2-4.7 3.2-7.9Z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.7l-3.6-2.8c-1 .7-2.3 1.1-3.8 1.1-2.9 0-5.4-2-6.3-4.6H2v2.9A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.7 14a6.6 6.6 0 0 1 0-4.2V7H2a11 11 0 0 0 0 9.9L5.7 14Z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.3 1.7l3.2-3.2A11 11 0 0 0 2 7l3.7 2.9C6.6 7.3 9.1 5.4 12 5.4Z"/></svg></footer></blockquote>
+<blockquote class="msg"><p>הקורס של שלומית עזר לי להבין איך לעזור ולפתח את הבן שלי ואיזה פעילויות לעשות איתו. אני מרגישה שהוא נתן לי כלים פרקטיים להתמודדות עם מצבים כמו בכי, שינה וקפיצות התפתחותיות. <mark>והחלק הכי חשוב הוא הליווי בוואטסאפ,</mark> כל פעם שלא ידעתי מה לעשות או הייתי צריכה עזרה, שאלתי בקבוצה וקיבלתי מענה מקצועי ועוזר.</p><footer><img class="av" src="assets/img/reviews/tal.png" alt="" width="36" height="36" loading="lazy"><b>טל ס.</b><span class="st" aria-label="5 כוכבים">★★★★★</span><svg class="g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h6a5.1 5.1 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.2-4.7 3.2-7.9Z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.7l-3.6-2.8c-1 .7-2.3 1.1-3.8 1.1-2.9 0-5.4-2-6.3-4.6H2v2.9A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.7 14a6.6 6.6 0 0 1 0-4.2V7H2a11 11 0 0 0 0 9.9L5.7 14Z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.3 1.7l3.2-3.2A11 11 0 0 0 2 7l3.7 2.9C6.6 7.3 9.1 5.4 12 5.4Z"/></svg></footer></blockquote>
+</div>
+<div class="nv-col">
+<blockquote class="msg"><p>שלומית ועדי שוסטר הן מהמלוות ההתפתחותיות הכי מקצועיות, חמות ומעוררות השראה שיש! הן יודעות להפוך כל שלב בהתפתחות התינוק לחוויה רגועה, בטוחה ומלאת ביטחון – בזכות שילוב נדיר של ידע מקצועי, יחס אישי והמון אהבה. <mark>הקורס האונליין שלהן הוא פשוט חובה לכל הורה</mark> שרוצה להבין באמת את התינוק שלו, ולהרגיש שיש לו את כל הכלים הנכונים לכל שלב בהתפתחות. ממליצה בחום גדול ❤️</p><footer><img class="av" src="assets/img/reviews/noam.png" alt="" width="36" height="36" loading="lazy"><b>נועם פ.</b><span class="st" aria-label="5 כוכבים">★★★★★</span><svg class="g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h6a5.1 5.1 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.2-4.7 3.2-7.9Z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.7l-3.6-2.8c-1 .7-2.3 1.1-3.8 1.1-2.9 0-5.4-2-6.3-4.6H2v2.9A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.7 14a6.6 6.6 0 0 1 0-4.2V7H2a11 11 0 0 0 0 9.9L5.7 14Z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.3 1.7l3.2-3.2A11 11 0 0 0 2 7l3.7 2.9C6.6 7.3 9.1 5.4 12 5.4Z"/></svg></footer></blockquote>
+<blockquote class="msg"><p>שלומית יקרה!! <mark>את שמש שבשמיים!</mark> איך עזרת לנו, איך את עוזרת לי עד היום כשתינוק שלי כבר גדל מאוד!!! את פשוט בן אדם הכי נכון למקצוע כל כך חשוב !! תודה רבה לך שלומית, על הלב שלך, על התשומת לב, על החיוך שלך!!!</p><footer><img class="av" src="assets/img/reviews/polina.png" alt="" width="36" height="36" loading="lazy"><b>פולינה ק.</b><span class="st" aria-label="5 כוכבים">★★★★★</span><svg class="g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h6a5.1 5.1 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.2-4.7 3.2-7.9Z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.7l-3.6-2.8c-1 .7-2.3 1.1-3.8 1.1-2.9 0-5.4-2-6.3-4.6H2v2.9A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.7 14a6.6 6.6 0 0 1 0-4.2V7H2a11 11 0 0 0 0 9.9L5.7 14Z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.3 1.7l3.2-3.2A11 11 0 0 0 2 7l3.7 2.9C6.6 7.3 9.1 5.4 12 5.4Z"/></svg></footer></blockquote>
+</div>
+<div class="nv-col">
+<blockquote class="msg"><p><mark>ההחלטה הכי טובה שלי כאמא</mark> הביטחון שקיבלתי מהידע הביא אותי להיות אמא מדהימה לילדיי כמו שתמיד חלמתי! למדתי להכיר, להבין ולהכיל את העולם של הקטנים שלנו בכל שלב בהתפתחות ובחיים! תודה לשלומית ולעדי על הכל! ❤️</p><footer><img class="av" src="assets/img/reviews/ella.png" alt="" width="36" height="36" loading="lazy"><b>אלה ח.</b><span class="st" aria-label="5 כוכבים">★★★★★</span><svg class="g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h6a5.1 5.1 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.2-4.7 3.2-7.9Z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.7l-3.6-2.8c-1 .7-2.3 1.1-3.8 1.1-2.9 0-5.4-2-6.3-4.6H2v2.9A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.7 14a6.6 6.6 0 0 1 0-4.2V7H2a11 11 0 0 0 0 9.9L5.7 14Z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.3 1.7l3.2-3.2A11 11 0 0 0 2 7l3.7 2.9C6.6 7.3 9.1 5.4 12 5.4Z"/></svg></footer></blockquote>
+<blockquote class="msg"><p><mark>אין מתנה יותר טובה שקניתי לעצמי</mark> יותר מהקורסים שלה (וקניתי😉) ממליצה בחום</p><footer><img class="av" src="assets/img/reviews/ariel.png" alt="" width="36" height="36" loading="lazy"><b>אריאל ק.</b><span class="st" aria-label="5 כוכבים">★★★★★</span><svg class="g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M22.6 12.2c0-.7-.1-1.4-.2-2H12v3.9h6a5.1 5.1 0 0 1-2.2 3.3v2.7h3.6c2-1.9 3.2-4.7 3.2-7.9Z"/><path fill="#34A853" d="M12 23c3 0 5.5-1 7.4-2.7l-3.6-2.8c-1 .7-2.3 1.1-3.8 1.1-2.9 0-5.4-2-6.3-4.6H2v2.9A11 11 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.7 14a6.6 6.6 0 0 1 0-4.2V7H2a11 11 0 0 0 0 9.9L5.7 14Z"/><path fill="#EA4335" d="M12 5.4c1.6 0 3.1.6 4.3 1.7l3.2-3.2A11 11 0 0 0 2 7l3.7 2.9C6.6 7.3 9.1 5.4 12 5.4Z"/></svg></footer></blockquote>
+</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SHLOMIT ===== -->
+  <section class="section w1-about" data-track-section="about">
+    <div class="container w1-about-in">
+      <figure class="w1-about-ph"><img src="assets/img/shlomit-baby2.jpg" alt="שלומית שוסטר עם תינוק" loading="lazy"></figure>
+      <div>
+        <h2>נעים להכיר, אני שלומית</h2>
+        <p>מומחית לגיל הרך, יועצת משפחתית ומדריכת הורים מוסמכת. אמא של רועי, עדי וגאיה.</p>
+        <p>למדתי והוכשרתי בארץ ובחו"ל: תואר ראשון ושני בתחום, הנחיית קבוצות, ייעוץ משפחתי והדרכת הורים, ליווי התפתחותי בשיטת צעד ראשון, אבחון וטיפול בשיטת ורדי, אימון ו־NLP.</p>
+        <p>כבר יותר מ־30 שנה אני מלווה הורים ומכשירה אנשי מקצוע. את WeekByWeek בניתי כדי שהידע הזה יהיה אצלכם בבית, בקלף אחד בכל שבוע.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ORDER ===== -->
+  <section class="section section--cream w1-order" id="order" data-track-section="order">
+    <div class="container">
+      <div class="w1-head center">
+        <h2>להזמין את הערכה</h2>
+      </div>
+      <div class="w1-plans">
+        <article class="w1-plan w1-plan--main">
+          <img src="assets/img/kit-in-use.jpg" alt="קלף WeekByWeek ליד תינוק על שטיח" loading="lazy">
+          <div class="w1-plan-b">
+            <h3>WeekByWeek לשנה הראשונה</h3>
+            <ul class="w1-ticks">
+              <li>52 קלפים ו־52 סרטונים של שלומית</li>
+              <li>יומן תיעוד בגב כל קלף</li>
+              <li>קופסה מעוצבת, מוכנה למתנה</li>
+            </ul>
+            <div class="w1-plan-price" data-price="wbw-year1"><b>₪345</b></div>
+            <p class="w1-sale sale-only">מחיר מבצע נובמבר, נגמר בעוד <span data-countdown-mini></span></p>
+            <a class="btn btn--primary btn--block btn--lg" href="#" data-buy="wbw-year1">להזמנת הערכה <i data-icon="arrow" class="arrow"></i></a>
+            <p class="w1-fine">משלוח עד 10 ימי עסקים · החזרה עד 14 יום <a href="terms.html#s5">לפי התקנון</a></p>
+          </div>
+        </article>
+        <article class="w1-plan w1-plan--alt">
+          <div class="w1-plan-b">
+            <p class="w1-plan-k">רוצים יותר ליווי?</p>
+            <h3>הקורס המלא לשנה הראשונה, והקלפים כלולים</h3>
+            <ul class="w1-ticks">
+              <li>13 סדנאות בווידאו לכל שלב בשנה הראשונה, יותר מ־25 שעות תוכן</li>
+              <li>תשובות לשאלות של היום־יום: בכי, שינה, התפתחות</li>
+              <li>ערכת WeekByWeek כלולה במחיר</li>
+            </ul>
+            <div class="w1-plan-price" data-price="fy-course"><b>₪977</b></div>
+            <a class="btn btn--ghost btn--block" href="nov.html#g-y1">לפרטים על הקורס</a>
+          </div>
+        </article>
+      </div>
+      <p class="w1-help"><a href="https://wa.me/972512279090?text=%D7%94%D7%99%D7%99%2C%20%D7%99%D7%A9%20%D7%9C%D7%99%20%D7%A9%D7%90%D7%9C%D7%94%20%D7%A2%D7%9C%20%D7%A2%D7%A8%D7%9B%D7%AA%20WeekByWeek%20%D7%9C%D7%A9%D7%A0%D7%94%20%D7%94%D7%A8%D7%90%D7%A9%D7%95%D7%A0%D7%94" target="_blank" rel="noopener"><i data-icon="whatsapp"></i> שאלה לפני שמזמינים? כתבו לנו בוואטסאפ</a></p>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section class="section" data-track-section="faq">
+    <div class="container">
+      <div class="section-head center"><h2>שאלות נפוצות</h2></div>
+      <div class="faq">
+        <details open><summary>הבייבי כבר בן כמה חודשים. זה עדיין מתאים?</summary><div class="answer"><p>כן. מתחילים מהקלף של השבוע שבו הבייבי נמצא עכשיו (אפשר לבדוק <a href="#week">כאן למעלה</a>), וממשיכים משם עד גיל שנה. גם הסרטונים של הקלפים הקודמים פתוחים לצפייה בכל זמן.</p></div></details>
+        <details><summary>איך מגיעים לסרטונים?</summary><div class="answer"><p>סורקים את הקוד שעל הקלף עם המצלמה של כל טלפון חכם, אייפון או אנדרואיד, והסרטון נפתח.</p></div></details>
+        <details><summary>אפשר לחזור ולצפות בסרטונים שוב?</summary><div class="answer"><p>בוודאי. כל הסרטונים זמינים בכל זמן ומכל מקום, דרך סריקת הקוד שעל הקלף.</p></div></details>
+        <details><summary>מתי הערכה מגיעה, ואפשר להחזיר?</summary><div class="answer"><p>הערכה נשלחת בשליח עד הבית, עד 10 ימי עסקים, ואפשר גם לתאם איסוף עצמי מרמת גן או גבעתיים. אפשר להחזיר או להחליף עד 14 יום מרגע שקיבלתם אותה, <a href="terms.html#s5">לפי התקנון</a>.</p></div></details>
+        <details><summary>אפשר לקנות כמתנת לידה?</summary><div class="answer"><p>בטח. הערכה מגיעה בקופסה מעוצבת ומתאימה בדיוק לזה. היא מתאימה גם לפני הלידה: הקלף הראשון מחכה לשבוע הראשון בבית.</p></div></details>
+        <details class="buyme-only"><summary>אפשר לשלם עם BUYME?</summary><div class="answer"><p>כן. <a href="https://wa.me/972512279090" target="_blank" rel="noopener">כתבו לנו בוואטסאפ</a> ונסביר איך לממש.</p></div></details>
+        <details><summary>רכשתי בעבר קורס. מגיעה לי הנחה על הקלפים?</summary><div class="answer"><p>כן. מי שרכשו קורס זכאים להנחה על ערכת הקלפים. <a href="https://wa.me/972512279090" target="_blank" rel="noopener">כתבו לנו בוואטסאפ</a> ונשלח לכם את ההטבה.</p></div></details>
+        <details><summary>מה ההבדל בין הערכה לקורס?</summary><div class="answer"><p>הערכה היא קלף וסרטון קצר לכל שבוע. הקורס המלא לשנה הראשונה כולל 13 סדנאות וידאו מעמיקות, ובתוכו גם ערכת WeekByWeek, כך שמי שלוקחים את הקורס לא צריכים לקנות אותה בנפרד.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA ===== -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="w1-final" data-track-section="final">
+        <h2>שבוע אחד בכל פעם, שנה שלמה ביחד</h2>
+        <p>52 קלפים, 52 סרטונים ויומן אחד שתשמרו.</p>
+        <div class="w1-final-row">
+          <span class="w1-final-price" data-price="wbw-year1" data-compact><b>₪345</b></span>
+          <a class="btn btn--light btn--lg" href="#" data-buy="wbw-year1">להזמנת הערכה <i data-icon="arrow" class="arrow"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div data-footer></div>
+<script src="assets/js/config.js?v=4b779a84fc"></script>
+<script src="assets/js/main.js?v=6229af194b"></script>
+<script src="assets/js/wbw1.js?v=f32facc443"></script>
+<script src="assets/js/pixel.js?v=272ad38d21"></script>
+<script src="assets/js/track.js?v=3ae50f84fa"></script>
+</body>
+</html>

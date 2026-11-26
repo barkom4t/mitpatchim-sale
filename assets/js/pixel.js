@@ -23,6 +23,7 @@
   WIX_PIXELS.forEach(function (id) { fbq("init", id); });
   fbq("track", "PageView"); // goes to every initialised pixel
   if (document.body && document.body.dataset.page === "nov") fbq("track", "ViewContent", { content_name: "November sale", currency: "ILS" });
+  if (document.body && document.body.dataset.page === "wbw1") fbq("track", "ViewContent", { content_ids: ["wbw-year1"], content_type: "product", content_name: "WeekByWeek שנה ראשונה", currency: "ILS" });
 
   var CFG = window.MB_CONFIG || { products: {} };
   document.addEventListener("click", function (ev) {

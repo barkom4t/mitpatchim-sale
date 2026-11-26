@@ -76,6 +76,7 @@
   var SECTIONS = [["nv-hero", "hero"], ["nv-perks", "perks"], ["deals", "deals"], ["nv-letter", "letter"], ["nv-voices", "reviews"], ["faq", "faq"], ["nv-final", "final"], ["announce", "topbar"], ["site-header", "header"], ["mobile-panel", "menu"], ["site-footer", "footer"], ["mcta", "sticky_cta"]];
   var sectionOf = function (el) {
     for (var n = el; n && n !== document.body; n = n.parentElement) {
+      if (n.dataset && n.dataset.trackSection) return n.dataset.trackSection;
       if (n.classList && n.classList.contains("nv-group")) return "stage_" + (n.dataset.cat || "");
       for (var i = 0; i < SECTIONS.length; i++) if ((n.id && n.id === SECTIONS[i][0]) || (n.classList && n.classList.contains(SECTIONS[i][0]))) return SECTIONS[i][1];
     }
@@ -156,6 +157,10 @@
     [[".nv-hero", "hero"], [".nv-perks", "perks"], ["#deals", "deals"], [".nv-letter", "letter"], [".nv-voices", "reviews"], [".faq", "faq"], [".nv-final", "final"]].forEach(function (s) {
       var el = document.querySelector(s[0]);
       if (el) { el.dataset.mbSection = s[1]; io.observe(el); }
+    });
+    // Other pages mark their sections with data-track-section="name"
+    document.querySelectorAll("[data-track-section]").forEach(function (el) {
+      if (!el.dataset.mbSection) { el.dataset.mbSection = el.dataset.trackSection; io.observe(el); }
     });
   }
 

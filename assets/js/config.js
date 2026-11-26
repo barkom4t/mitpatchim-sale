@@ -172,7 +172,7 @@ window.MB_CONFIG.linkMap = {
   "product-gift-cards-and-carrier.html": "https://www.shlomit-schuster.com/product-page/מתנת-לידה-קלפים-מנשא-לאמר",
   "product-choosing-daycare-lecture.html": "https://www.shlomit-schuster.com/product-page/סדנה-בחירת-גן-והסתגלות-לגן",
   "product-first-aid-workshop.html": "https://www.shlomit-schuster.com/product-page/סדנה-דיגיטלית-עזרה-ראשונה-והחייאת-תינוקות-ומדריך-בטיחות",
-  "product-weekbyweek-first-year.html": "https://www.shlomit-schuster.com/product-page/ערכת-קלפים-מתפתחים-ביחד-week-by-week",
+  "product-weekbyweek-first-year.html": "weekbyweek-year1.html",
   "product-montessori-workshop.html": "https://www.shlomit-schuster.com/product-page/קורס-בודד-הסביבה-המונטסורית",
   "product-routine-and-sleep.html": "https://www.shlomit-schuster.com/product-page/קורס-בודד-סדר-יום-ושינה",
   "product-welcome-baby-course.html": "https://www.shlomit-schuster.com/product-page/קורס-דיגיטלי-וואלקם-בייבי",
