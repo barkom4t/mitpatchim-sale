@@ -7,6 +7,10 @@ window.MB_CONFIG = {
      or your own endpoint). Leave empty to show the success message only. */
   formEndpoint: "",
 
+  /* First-party analytics (assets/js/track.js -> analytics/ Worker -> admin portal).
+     Empty = off (local development). The deploy build fills in the live collector. */
+  analytics: { endpoint: "" },
+
   /* Optional: open checkout links in a new tab (true) or the same tab (false). */
   checkoutNewTab: true,
 
@@ -179,3 +183,4 @@ window.MB_CONFIG.linkMap = {
   "product-first-year-reservists.html": "https://www.shlomit-schuster.com/product-page/תוכנית-הליווי-לשנה-הראשונה-מילואים",
   "product-second-year-reservists.html": "https://www.shlomit-schuster.com/product-page/תוכנית-הליווי-לשנה-השנייה-מילואים"
 };
+window.MB_CONFIG.analytics = { endpoint: "https://mitpatchim-analytics.hlomit.workers.dev/collect" };
