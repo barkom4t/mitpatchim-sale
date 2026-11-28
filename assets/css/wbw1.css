@@ -258,3 +258,32 @@
 .w1-ink .l3 { right: 47.1%; bottom: 16.5%; width: 43%; }
 .w1-ink span.is-typing::after { content: ""; display: inline-block; width: 2px; height: .9em; margin-inline-start: 2px; background: #27407A; vertical-align: -.1em; animation: w1caret .7s steps(1) infinite; }
 @keyframes w1caret { 50% { opacity: 0; } }
+
+/* ---- Trust line under the hero button ---- */
+.w1-trust { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 14px 0 0; padding: 0; font-size: .9rem; color: var(--ink-2); }
+.w1-trust li { display: inline-flex; align-items: center; gap: 6px; }
+.w1-trust li::before { content: "✓"; color: var(--accent); font-weight: 700; }
+.w1-trust b { color: var(--ink); }
+
+/* ---- Lead step (name + phone) before checkout ---- */
+.w1-ld { border: 0; padding: 0; border-radius: var(--r-lg); width: min(94vw, 440px); background: var(--surface); color: var(--ink); box-shadow: var(--shadow-lg); overflow: visible; }
+.w1-ld::backdrop { background: rgba(30, 18, 15, .6); }
+.w1-ld-f { display: grid; gap: 6px; padding: 30px 26px 22px; text-align: start; }
+.w1-ld-k { margin: 0; justify-self: start; padding: 4px 12px; border-radius: 99px; background: var(--blush); color: var(--terra-700); font-weight: 600; font-size: .85rem; }
+.w1-ld h2 { margin: 6px 0 2px; font-size: 1.45rem; line-height: 1.25; }
+.w1-ld-sub { margin: 0 0 10px; color: var(--ink-2); font-size: .95rem; line-height: 1.5; }
+.w1-ld label { font-weight: 600; font-size: .92rem; margin-top: 6px; }
+.w1-ld input { font: inherit; font-size: 1.05rem; padding: 12px 14px; border: 1.5px solid var(--line-strong); border-radius: var(--r-sm); background: #fff; color: var(--ink); width: 100%; box-sizing: border-box; }
+.w1-ld input[dir="ltr"] { text-align: right; }
+.w1-ld input:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(175, 89, 69, .15); }
+.w1-ld input[aria-invalid="true"] { border-color: #C0392B; }
+.w1-ld-err { margin: 4px 0 0; color: #B03A2E; font-size: .9rem; }
+.w1-ld .btn { margin-top: 12px; }
+.w1-ld .btn[disabled] { opacity: .7; cursor: progress; }
+.w1-ld-fine { margin: 6px 0 0; font-size: .8rem; color: var(--ink-3); text-align: center; }
+.w1-ld-fine a { color: inherit; text-decoration: underline; }
+.w1-ld-x { position: absolute; top: 10px; inset-inline-end: 10px; width: 36px; height: 36px; border-radius: 50%; border: 0; background: var(--cream); color: var(--ink); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+@media (max-width: 560px) {
+  .w1-ld { width: 100vw; max-width: 100vw; margin: auto auto 0; border-radius: var(--r-lg) var(--r-lg) 0 0; }
+  .w1-ld-f { padding: 26px 20px 20px; }
+}

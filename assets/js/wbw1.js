@@ -93,6 +93,93 @@
   items.forEach(function (li) { li.addEventListener("click", function () { pick(li.dataset.spot); }); });
   if (spots.length) pick("1");
 
+  /* ---- Checkout: short lead step (name + phone), then the Wix store with UTMs ---- */
+  // The visitor's own campaign tags travel on to the store, so Wix reports the same source.
+  var utmFor = function () {
+    var out = {}, ctx = null;
+    try { ctx = JSON.parse(sessionStorage.getItem("mb_ctx") || "null"); } catch (e) { ctx = null; }
+    var q = new URLSearchParams(location.search);
+    [["utm_source", "src"], ["utm_medium", "med"], ["utm_campaign", "camp"], ["utm_content", "cont"], ["utm_term", "term"]].forEach(function (k) {
+      var v = q.get(k[0]) || (ctx && ctx[k[1]]) || "";
+      if (v) out[k[0]] = v;
+    });
+    if (!out.utm_source) { out.utm_source = "sale_site"; out.utm_medium = "landing_page"; out.utm_campaign = "wbw1_november"; }
+    return out;
+  };
+  var checkoutUrl = function (a) {
+    var href = a.getAttribute("href") || "";
+    try {
+      var u = new URL(href, location.href);
+      if (u.hostname === location.hostname) return href;
+      var utm = utmFor();
+      Object.keys(utm).forEach(function (k) { if (!u.searchParams.has(k)) u.searchParams.set(k, utm[k]); });
+      return u.toString();
+    } catch (e) { return href; }
+  };
+  var ls = function (k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } };
+  var leadDlg = document.querySelector("[data-lead-dialog]");
+  var leadForm = leadDlg && leadDlg.querySelector("[data-lead-form]");
+  var pending = null;
+  var go = function (url) { if (url) window.location.href = url; };
+
+  document.addEventListener("click", function (ev) {
+    var a = ev.target.closest && ev.target.closest("a[data-buy]");
+    if (!a) return;
+    var url = checkoutUrl(a);
+    ev.preventDefault();
+    // Already left details on this device: straight to checkout
+    if (!leadDlg || typeof leadDlg.showModal !== "function" || ls("mb_lead_done") === "1") { go(url); return; }
+    pending = { url: url, key: a.getAttribute("data-buy") };
+    leadDlg.showModal();
+    if (window.MBT) window.MBT("form", "open", pending.key, null, "lead");
+    setTimeout(function () { var f = leadDlg.querySelector("#lead-name"); if (f) f.focus(); }, 50);
+  });
+
+  if (leadDlg && leadForm) {
+    var err = leadForm.querySelector("[data-lead-err]");
+    var close = function () { if (leadDlg.open) leadDlg.close(); };
+    leadDlg.querySelector("[data-lead-close]").addEventListener("click", function () { close(); if (window.MBT) window.MBT("form", "close", pending && pending.key, null, "lead"); });
+    leadDlg.addEventListener("click", function (e) { if (e.target === leadDlg) close(); });
+    var normPhone = function (v) {
+      var d = String(v || "").replace(/[^\d+]/g, "");
+      if (d.indexOf("+972") === 0) d = "0" + d.slice(4); else if (d.indexOf("972") === 0 && d.length >= 12) d = "0" + d.slice(3);
+      d = d.replace(/\D/g, "");
+      return /^0(5\d|7\d)\d{7}$/.test(d) ? d : "";
+    };
+    leadForm.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var nameEl = leadForm.querySelector("#lead-name"), phoneEl = leadForm.querySelector("#lead-phone");
+      var name = nameEl.value.replace(/\s+/g, " ").trim(), phone = normPhone(phoneEl.value);
+      nameEl.setAttribute("aria-invalid", String(name.length < 2));
+      phoneEl.setAttribute("aria-invalid", String(!phone));
+      if (name.length < 2) { err.textContent = "נא למלא שם מלא"; err.hidden = false; nameEl.focus(); return; }
+      if (!phone) { err.textContent = "נא להזין מספר טלפון תקין"; err.hidden = false; phoneEl.focus(); return; }
+      err.hidden = true;
+      var btn = leadForm.querySelector("button[type=submit]"); btn.disabled = true;
+      var key = (pending && pending.key) || "wbw-year1";
+      var p = CFG.products && CFG.products[key];
+      var value = (CFG.sale && CFG.sale.prices && CFG.sale.prices[key]) || (p && p.price) || null;
+      var ctx = null; try { ctx = JSON.parse(sessionStorage.getItem("mb_ctx") || "null"); } catch (x) { ctx = null; }
+      // 1) our own lead store (admin portal)
+      var ep = CFG.analytics && CFG.analytics.endpoint;
+      var sent = Promise.resolve();
+      if (ep) {
+        sent = fetch(ep.replace(/\/collect$/, "/lead"), {
+          method: "POST", mode: "cors", credentials: "omit", keepalive: true,
+          headers: { "Content-Type": "text/plain;charset=UTF-8" },
+          body: JSON.stringify({ name: name, phone: phone, product: key, value: value, sid: sessionStorage.getItem("mb_sid") || "", ctx: ctx || {}, path: location.pathname }),
+        }).catch(function () {});
+      }
+      // 2) Meta pixel + first-party analytics
+      if (window.MBPixel) window.MBPixel.lead({ key: key, name: (p && p.name) || key, value: value }, { name: name, phone: phone });
+      if (window.MBT) window.MBT("lead", key, (p && p.name) || key, value, "lead");
+      ls("mb_lead_done", "1");
+      var url = pending && pending.url;
+      var t = setTimeout(function () { go(url); }, 1200);
+      sent.then(function () { clearTimeout(t); setTimeout(function () { go(url); }, 150); });
+    });
+  }
+
   /* ---- Parents' messages: tap to enlarge ---- */
   var lb = document.querySelector("[data-lb]");
   if (lb && typeof lb.showModal === "function") {

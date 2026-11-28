@@ -3,6 +3,7 @@
    PageView ........ every page load
    ViewContent ..... the sale page itself
    InitiateCheckout  click on a buy button (value = current price)
+   Lead ............ name + phone left in the step before checkout (WeekByWeek page)
    Contact ......... click on a WhatsApp / phone link */
 (function () {
   "use strict";
@@ -24,6 +25,29 @@
   fbq("track", "PageView"); // goes to every initialised pixel
   if (document.body && document.body.dataset.page === "nov") fbq("track", "ViewContent", { content_name: "November sale", currency: "ILS" });
   if (document.body && document.body.dataset.page === "wbw1") fbq("track", "ViewContent", { content_ids: ["wbw-year1"], content_type: "product", content_name: "WeekByWeek שנה ראשונה", currency: "ILS" });
+
+  /* Lead (called from wbw1.js after the name + phone step). The sale-page pixel gets the
+     standard Lead event with advanced matching (Meta hashes name/phone in the browser before
+     sending), which improves ad attribution. The Wix pixels get a custom event only. */
+  window.MBPixel = {
+    lead: function (item, user) {
+      try {
+        if (user) {
+          var parts = String(user.name || "").trim().split(/\s+/);
+          var ud = {};
+          if (user.phone) ud.ph = "972" + String(user.phone).replace(/^0/, "");
+          if (parts[0]) ud.fn = parts[0].toLowerCase();
+          if (parts.length > 1) ud.ln = parts.slice(1).join(" ").toLowerCase();
+          ud.country = "il";
+          fbq("init", PIXEL_ID, ud);
+        }
+        var data = { content_ids: [item.key], content_name: item.name, content_type: "product", currency: "ILS" };
+        if (item.value) data.value = item.value;
+        fbq("trackSingle", PIXEL_ID, "Lead", data);
+        WIX_PIXELS.forEach(function (id) { fbq("trackSingleCustom", id, "SaleLead", data); });
+      } catch (e) { /* never block checkout */ }
+    },
+  };
 
   var CFG = window.MB_CONFIG || { products: {} };
   document.addEventListener("click", function (ev) {
